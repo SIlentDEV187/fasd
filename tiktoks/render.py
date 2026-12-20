@@ -297,7 +297,7 @@ class Scene:
         d.rounded_rectangle([W / 2 - lw / 2, ly, W / 2 + lw / 2, ly + 8], radius=4, fill=acc + (230,))
 
         # pulsierende Ringe, reagieren auf jedes gesprochene Wort
-        if move > 0:
+        if move > 0 and getattr(self, 'rings', True):
             last = max([w[1] for w in self.words if w[1] <= t] or [-9])
             kick = math.exp(-(t - last) * 6)
             cx, cy = W / 2, 760
