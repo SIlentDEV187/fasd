@@ -192,7 +192,8 @@ def draw_lines(d, lines, hl, x, y, size, acc, align="center", maxw=None):
 def make_covers(v, sc, outdir):
     acc = tuple(int(c) for c in sc.acc)
     lines = v["thumb"].split("\n")
-    t = sc.dur * 0.55
+    k = len(sc.shapes) - 1
+    t = 1.3 / k * max(sc.dur - 2.0, 1)  # Form 2 voll ausgebildet
     bg = sc.background(t).convert("RGBA")
     # 9:16 Cover
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
@@ -202,9 +203,9 @@ def make_covers(v, sc, outdir):
     bw = d.textlength(badge, font=fb) + 70
     d.rounded_rectangle([(W - bw) / 2, 190, (W + bw) / 2, 274], radius=42, fill=(0, 0, 0, 150), outline=acc + (255,), width=4)
     d.text(((W - bw) / 2 + 35, 207), badge, font=fb, fill=(255, 255, 255, 255))
-    draw_lines(d, lines, v["thumb_hl"], W / 2, 1150, 150, acc, maxw=W - 120)
+    yend = draw_lines(d, lines, v["thumb_hl"], W / 2, 1060, 140, acc, maxw=W - 120)
     name = v["title"].replace("\n", "")
-    R.Scene.text_center(sc, d, W / 2, 1620, name, R.font(R.F_BOLD, 60), acc + (255,), stroke=5, sfill=(0, 0, 0, 220))
+    R.Scene.text_center(sc, d, W / 2, yend + 40, name, R.font(R.F_BOLD, 60), acc + (255,), stroke=5, sfill=(0, 0, 0, 220))
     cover = bg.copy(); cover.alpha_composite(ov)
     cover.convert("RGB").save(os.path.join(outdir, v["slug"] + "_cover_9x16.jpg"), quality=93)
     # 16:9 Thumbnail (YouTube)
@@ -273,6 +274,13 @@ if __name__ == "__main__":
     outdir = sys.argv[1]
     sel = sys.argv[2:]
     work = os.path.join(outdir, "_work"); os.makedirs(work, exist_ok=True)
+    if sel and sel[0] == "--covers":
+        for v in VIDEOS2:
+            voice, words = R.make_voice(v, work)
+            dur = R.audio_duration(voice) + 2.0
+            sc = Scene3D(v, [(w, a + 0.4, b + 0.4) for (w, a, b) in words], dur)
+            make_covers(v, sc, outdir); print("cover", v["slug"])
+        sys.exit()
     if sel and sel[0] == "--preview":
         # schnelle Vorschau ohne Stimme: Standbilder des Hintergrunds
         v = VIDEOS2[int(sel[1])]
