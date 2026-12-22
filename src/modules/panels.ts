@@ -1,0 +1,13 @@
+import { crmPanels } from "./crm/panels";
+import { salesPanels } from "./sales/panels";
+import { ordersPanels } from "./orders/panels";
+import { planningPanels } from "./planning/panels";
+import { staffPanels } from "./staff/panels";
+import { fleetPanels } from "./fleet/panels";
+import { cleaningPanels } from "./cleaning/panels";
+import { laundryPanels } from "./laundry/panels";
+import { clearancePanels } from "./clearance/panels";
+import { financePanels } from "./finance/panels";
+import { communicationPanels } from "./communication/panels";
+import { automationPanels } from "./automation/panels";
+export const panelsFor = (slug: string) => [...crmPanels, ...salesPanels, ...ordersPanels, ...planningPanels, ...staffPanels, ...fleetPanels, ...cleaningPanels, ...laundryPanels, ...clearancePanels, ...financePanels, ...communicationPanels, ...automationPanels].filter((p) => p.slug === slug);

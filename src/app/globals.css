@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+:root {
+  --brand: #10243f; --brand-deep: #0b1a2e; --accent: #0b6e7f; --accent-ink: #ffffff;
+  --bg: #f4f6f8; --surface: #ffffff; --raised: #ffffff; --ink: #14202f; --muted: #5a6879; --line: #dce2e9; --line-strong: #b9c4d0; --hover: #eef2f5; --accent-soft: #e2f0f2; --accent-text: #0a5f6e;
+  --ok: #1c6b3f; --ok-soft: #e0f1e7; --warn: #8f4d00; --warn-soft: #fdeed9; --crit: #a92222; --crit-soft: #fbe4e3; --info: #1f4f8f; --info-soft: #e3ecf8;
+  --d-reinigung: #0b7a8c; --d-waescherei: #4461b5; --d-entruempelung: #8b3f73;
+}
+.dark {
+  --brand: #0c1828; --brand-deep: #08111d; --accent: #2a9db0; --accent-ink: #04161a;
+  --bg: #0e1721; --surface: #152130; --raised: #1b2a3c; --ink: #e5ebf2; --muted: #98a8ba; --line: #26374b; --line-strong: #3c516a; --hover: #1c2b3d; --accent-soft: #12353d; --accent-text: #6fcbda;
+  --ok: #7fd3a0; --ok-soft: #14352450; --warn: #f0b36a; --warn-soft: #3d2a1080; --crit: #f39a94; --crit-soft: #44191980; --info: #93b9ee; --info-soft: #1a2f4d;
+  --d-reinigung: #3bb1c4; --d-waescherei: #8099e6; --d-entruempelung: #cc7fb3; color-scheme: dark;
+}
+@theme inline {
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --color-brand: var(--brand); --color-brand-deep: var(--brand-deep); --color-accent: var(--accent); --color-accent-ink: var(--accent-ink); --color-accent-soft: var(--accent-soft); --color-accent-text: var(--accent-text);
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-raised: var(--raised); --color-ink: var(--ink); --color-muted: var(--muted); --color-line: var(--line); --color-line-strong: var(--line-strong); --color-hover: var(--hover);
+  --color-ok: var(--ok); --color-ok-soft: var(--ok-soft); --color-warn: var(--warn); --color-warn-soft: var(--warn-soft); --color-crit: var(--crit); --color-crit-soft: var(--crit-soft); --color-info: var(--info); --color-info-soft: var(--info-soft);
+  --color-reinigung: var(--d-reinigung); --color-waescherei: var(--d-waescherei); --color-entruempelung: var(--d-entruempelung);
+}
+@layer base {
+  * { border-color: var(--line); }
+  html { font-size: 14px; -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-variant-numeric: tabular-nums; line-height: 1.5; }
+  h1, h2, h3 { text-wrap: balance; }
+  button:not(:disabled), [role="button"], select, summary { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+  input, select, textarea { font: inherit; }
+}
+@media (max-width: 767px) { html { font-size: 15px; } input, select, textarea { font-size: 16px !important; } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+@media print { .no-print { display: none !important; } body { background: #fff; } }
+@keyframes pop { from { opacity: 0; transform: translateY(4px) scale(0.99); } }
+.pop { animation: pop 0.14s ease-out; }
