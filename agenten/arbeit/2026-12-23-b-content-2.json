@@ -1,0 +1,24 @@
+{
+  "slug": "10_planungsfehlschluss",
+  "nr": 10,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": ["https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf"],
+  "tiktok": "„Fünf Minuten noch!“ Und du stehst im Handtuch da. 🚿 Wir unterschätzen oft, wie lange unsere eigenen Aufgaben dauern. Wie lang sind deine fünf Minuten wirklich? 👇 #psychologie #planungsfehlschluss #zuspät #unpünktlich #wissen",
+  "yt_title": "„Fünf Minuten noch!“ … im Handtuch 🚿 #psychologie #shorts",
+  "yt_desc": "Du sagst fünf Minuten und glaubst es auch noch. Das Muster heißt Planungsfehlschluss: Wir unterschätzen oft, wie lange unsere eigenen Aufgaben dauern.\n\nIn einer Studie schätzten Studierende, wann ihre Abschlussarbeit fertig ist: im Schnitt nach 33,9 Tagen. Gebraucht haben sie 55,5. Selbst den Termin für den Fall, dass alles so schlecht wie möglich läuft, hielten nur 48,7 Prozent ein. Es war eine kleine Gruppe, auf jeden Menschen und jede Aufgabe lässt sich das nicht übertragen.\n\nDie Szene mit dem Kumpel ist erfunden, die Balken sind schematisch.\n\nQuelle: Buehler, Griffin & Ross (1994), Journal of Personality and Social Psychology, https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf\n\n#psychologie #planungsfehlschluss #unpünktlich #shorts",
+  "yt_tags": "psychologie, planungsfehlschluss, planning fallacy, unpünktlich, zu spät, zeitplanung, abschlussarbeit, shorts",
+  "cover": "FÜNF MINUTEN NOCH!",
+  "szenen": [
+    {"typ": "wort", "sagt": "Fünf Minuten noch, schreibst du. Im Handtuch.", "betont": ["Fünf", "Handtuch"], "emoji": "🚿"},
+    {"typ": "chat", "sagt": "Dein Kumpel steht unten. Seit zwanzig Minuten.", "name": "Kumpel", "nachrichten": [["du", "Steh unten."], ["ich", "5 Minuten!"], ["du", "Ich hör deinen Föhn."]]},
+    {"typ": "gedanke", "sagt": "Und das Schlimmste: Du glaubst dir das.", "emoji": "😌", "gedanken": ["Locker machbar.", "Haare trocknen allein", "Socken? Unterwegs."]},
+    {"typ": "wort", "sagt": "Studierende sollten mal schätzen: Wann ist meine Abschlussarbeit fertig?", "betont": ["schätzen", "Abschlussarbeit"], "emoji": "🎓"},
+    {"typ": "balken", "sagt": "Geschätzt: rund vierunddreißig Tage. Gebraucht: im Schnitt fast sechsundfünfzig.", "balken": [["Geschätzt", 55, "😎"], ["Gebraucht", 90, "🫠"]]},
+    {"typ": "wort", "sagt": "Gut, Optimisten. Also anders gefragt: Und wenn alles schiefgeht?", "betont": ["Optimisten", "schiefgeht"], "emoji": "🔥"},
+    {"typ": "stempel", "sagt": "Den Termin schafft dann ja wohl jeder. Oder?", "zeile": "Den Termin schafft jeder.", "stempel": "ABWARTEN"},
+    {"typ": "wort", "sagt": "Nicht mal die Hälfte war bis dahin fertig.", "betont": ["Hälfte"], "emoji": "💀"},
+    {"typ": "chat", "sagt": "Und dein Kumpel? Der wartet noch. Du suchst Socken.", "name": "Kumpel", "nachrichten": [["ich", "Sitze quasi schon im Auto!"], ["du", "Ich lehne an deinem Auto."]]},
+    {"typ": "cta", "sagt": "Schick das dem, der immer gleich da ist.", "zeile": "Schick das deinem „Bin gleich da“", "emoji": "⏰"}
+  ]
+}

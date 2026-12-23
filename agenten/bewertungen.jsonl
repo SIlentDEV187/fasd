@@ -1,3 +1,5 @@
 {"datum": "2026-12-23", "agent": "scout-1", "aufgabe": "2026-12-23-scout", "punkte": 62.0, "art": "pruefer"}
 {"datum": "2026-12-23", "agent": "content-1", "aufgabe": "2026-12-23-content", "punkte": 76.0, "art": "pruefer"}
 {"datum": "2026-12-23", "agent": "content-1", "aufgabe": "2026-12-23-content", "punkte": 20.0, "art": "ergebnis"}
+{"datum": "2026-12-23", "agent": "content-1", "aufgabe": "2026-12-23-content-b", "punkte": 75.0, "art": "pruefer"}
+{"datum": "2026-12-23", "agent": "content-2", "aufgabe": "2026-12-23-content-b", "punkte": 77.0, "art": "pruefer"}

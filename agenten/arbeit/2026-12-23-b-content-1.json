@@ -1,0 +1,24 @@
+{
+  "slug": "10_planungsfehlschluss",
+  "nr": 10,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": ["https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf"],
+  "tiktok": "„Bin in 5 Minuten fertig“ und dann erst mal Socken suchen 🧦 Wir unterschätzen oft, wie lange unsere eigenen Aufgaben dauern. Wie lang sind deine fünf Minuten wirklich? 👇 #psychologie #planungsfehlschluss #zuspät #zeitmanagement #wissen",
+  "yt_title": "Deine 5 Minuten sind keine 5 Minuten 🧦 #psychologie #shorts",
+  "yt_desc": "„Bin gleich fertig!“ Klar. Wir unterschätzen oft, wie lange unsere eigenen Aufgaben dauern: der Planungsfehlschluss. In einer kleinen Studie mit 37 Studierenden lag die Schätzung für die Abgabe der Abschlussarbeit im Schnitt bei 33,9 Tagen, gebraucht wurden 55,5 Tage (Mittelwerte von 33 Personen, vier waren bei Studienende noch nicht fertig).\n\nDer Tipp: Schau, wie lange es letztes Mal gedauert hat, und plane bewusst damit. In einem weiteren Versuch der Studie waren die Schätzungen so im Schnitt nicht mehr zu optimistisch. Im Einzelfall trafen sie aber nicht genauer, und schneller fertig wurde auch niemand dadurch.\n\nDie Chat-Szene ist erfunden, die Balken sind schematisch.\n\nQuelle: Buehler, Griffin & Ross (1994), Journal of Personality and Social Psychology, https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf\n\n#psychologie #planungsfehlschluss #zeitmanagement #shorts",
+  "yt_tags": "psychologie, planungsfehlschluss, zeitmanagement, zu spät, pünktlichkeit, abschlussarbeit, planung, shorts",
+  "cover": "NUR FÜNF MINUTEN?!",
+  "szenen": [
+    {"typ": "wort", "sagt": "Deine fünf Minuten sind keine fünf Minuten.", "betont": ["fünf", "keine"], "emoji": "⏰"},
+    {"typ": "chat", "sagt": "Du schreibst: Bin gleich fertig! Und suchst noch Socken.", "name": "Beste Freundin", "nachrichten": [["du", "Wo bleibst du?"], ["ich", "Bin in 5 Minuten fertig!"], ["du", "Das war vor 40 Minuten 🙃"]]},
+    {"typ": "wort", "sagt": "Das heißt Planungsfehlschluss.", "betont": ["Planungsfehlschluss"], "emoji": "🧦"},
+    {"typ": "wort", "sagt": "Studierende sollten schätzen: Wann ist die Abschlussarbeit fertig?", "betont": ["Wann", "Abschlussarbeit"], "emoji": "🎓"},
+    {"typ": "balken", "sagt": "Geschätzt, im Schnitt: vierunddreißig Tage. Gebraucht: fast sechsundfünfzig.", "balken": [["Geschätzt", 49, "😎"], ["Gebraucht", 80, "😵"]]},
+    {"typ": "stempel", "sagt": "Sogar die Schätzung für den schlimmsten Fall? Bei rund der Hälfte zu knapp.", "zeile": "Wenn alles schiefgeht, reicht das.", "stempel": "ZU KNAPP"},
+    {"typ": "gedanke", "sagt": "Denn beim Planen läuft im Kopf alles glatt.", "emoji": "😌", "gedanken": ["Kein Stau", "Drucker druckt", "Socken liegen bereit"]},
+    {"typ": "wort", "sagt": "Frag dich lieber: Wie lange hat es letztes Mal gedauert?", "betont": ["letztes", "Mal"], "emoji": "🔙"},
+    {"typ": "wort", "sagt": "Und plan damit. Im Versuch half das gegen zu optimistische Schätzungen.", "betont": ["damit", "half"]},
+    {"typ": "cta", "sagt": "Schick das jemandem, der immer gleich fertig ist.", "zeile": "Schick das deinem „Bin gleich fertig“", "emoji": "🧦"}
+  ]
+}
