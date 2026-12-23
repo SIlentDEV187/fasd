@@ -24,7 +24,8 @@ Du verteilst die Arbeit, prüfst sie und entscheidest über das Team. Pro Lauf g
    (Kopie im Scratchpad). Bei nur einem Ergebnis ebenso.
 4. Noten eintragen: `python3 agenten/auslese.py note <id> <aufgabe> <punkte>`. Punkte nie selbst ändern.
 5. Durchgefallenes einmal vom selben Agenten nachbessern lassen. Die erste Note bleibt.
-6. Content: freigegebenes JSON nach `agenten/videos/<slug>.json`, dann `python3 agenten/video.py <slug>` und Bilder vom Anfang, der Mitte und dem Schluss prüfen.
+6. Content: freigegebenes JSON nach `agenten/videos/<slug>.json`, dann `python3 agenten/clip.py agenten/videos/<slug>.json`
+   und den Kontrollbogen `agenten/videos/out/<slug>_kontrolle.jpg` ansehen (Format: `agenten/FORMAT.md`).
    Videodateien nicht committen (zu groß), sondern mit `SendUserFile` in den Chat schicken.
 7. Committen und pushen.
 
@@ -35,6 +36,11 @@ Du verteilst die Arbeit, prüfst sie und entscheidest über das Team. Pro Lauf g
 3. Neuer Herausforderer hat noch keinen Stil: aus den Kritikpunkten des Prüfers eine **deutlich andere** Arbeitsweise
    ableiten und mit `auslese.py stil <id> "…"` setzen.
 4. Auswertungs-Agent schreibt den Bericht. Kernpunkte und Freigabeliste kurz in den Chat.
+
+## Urteil des Nutzers
+Es zählt mehr als der Prüfer. Sagt er etwas zu einem Ergebnis, sofort eintragen:
+`auslese.py note <id> <aufgabe> <punkte> --art ergebnis` mit schlecht = 20, okay = 60, gut = 90.
+Bei „schlecht“ zusätzlich sofort `auslese.py herausfordern <id> "<deutlich andere Arbeitsweise>"`.
 
 ## Regeln der Auslese
 Entschieden wird ab 5 Noten. Unter 60 Punkten kommt ein Herausforderer, er gewinnt mit mindestens 5 Punkten Vorsprung.

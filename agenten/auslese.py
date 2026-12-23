@@ -4,6 +4,7 @@
   auslese.py status
   auslese.py note AGENT AUFGABE PUNKTE [--art pruefer|ergebnis]
   auslese.py stil AGENT "Arbeitsweise"
+  auslese.py herausfordern AGENT "Arbeitsweise"   (wenn der Nutzer unzufrieden ist)
   auslese.py auswerten
 """
 import argparse, json, os
@@ -83,6 +84,16 @@ def auswerten(team, noten):
     return log
 
 
+def herausfordern(team, agent, stil):
+    """Nutzer findet einen Agenten schwach: sofort Herausforderer, ohne auf Noten zu warten."""
+    a = next((x for x in team["agenten"] if x["id"] == agent and x["status"] == "aktiv"), None)
+    if a is None or a["rolle"] in FEST:
+        raise ValueError(f"Kein herausforderbarer Agent: {agent}")
+    if any(b["status"] == "herausforderer" and b["rolle"] == a["rolle"] for b in team["agenten"]):
+        raise ValueError(f"In der Rolle {a['rolle']} laeuft schon ein Duell")
+    return neuer(team, a, "herausforderer", stil, gegen=agent)
+
+
 def lade_noten(pfad=NOTEN):
     if not os.path.exists(pfad):
         return []
@@ -117,12 +128,19 @@ def main():
     n = s.add_parser("note"); n.add_argument("agent"); n.add_argument("aufgabe"); n.add_argument("punkte", type=float)
     n.add_argument("--art", choices=list(GEWICHT), default="pruefer")
     st = s.add_parser("stil"); st.add_argument("agent"); st.add_argument("text")
+    hf = s.add_parser("herausfordern"); hf.add_argument("agent"); hf.add_argument("text")
     a = p.parse_args(); team = lade_team(); noten = lade_noten()
     if a.cmd == "note":
         try:
             note(NOTEN, team, a.agent, a.aufgabe, a.punkte, a.art)
         except ValueError as e:
             p.error(str(e))
+    elif a.cmd == "herausfordern":
+        try:
+            print(herausfordern(team, a.agent, a.text)["id"])
+        except ValueError as e:
+            p.error(str(e))
+        sichere_team(team)
     elif a.cmd == "stil":
         treffer = [x for x in team["agenten"] if x["id"] == a.agent]
         if not treffer:

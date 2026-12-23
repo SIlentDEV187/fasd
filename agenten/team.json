@@ -34,6 +34,14 @@
       "status": "aktiv",
       "seit": "2026-12-23",
       "stil": "Drei Sätze Lage, eine Empfehlung. Keine Zahl ohne Quelle."
+    },
+    {
+      "id": "content-2",
+      "rolle": "content",
+      "stil": "Wie ein Kumpel, der dir was Krasses erzählt. Du-Form, kurze Sätze, eine peinliche Alltagsszene zum Wiedererkennen, Spannung bis zum Schluss offen halten, trockener Humor. Keine Vorlesung.",
+      "status": "herausforderer",
+      "seit": "2026-12-23",
+      "gegen": "content-1"
     }
   ]
 }

@@ -72,6 +72,12 @@ class Auslese(unittest.TestCase):
         n = noten("c1", 10) + noten("c1", 80)
         self.assertEqual(A.schnitt(n, "c1"), 80)
 
+    def test_nutzer_kann_sofort_herausfordern(self):
+        t = team("c1"); h = A.herausfordern(t, "c1", "neu")
+        self.assertEqual((h["status"], h["gegen"], h["stil"]), ("herausforderer", "c1", "neu"))
+        with self.assertRaises(ValueError):
+            A.herausfordern(t, "c1", "nochmal")
+
     def test_ungueltige_eingaben(self):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "n.jsonl"); t = team("c1")

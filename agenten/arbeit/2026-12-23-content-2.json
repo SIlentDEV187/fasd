@@ -1,0 +1,24 @@
+{
+  "slug": "09_liking_gap_v2",
+  "nr": 9,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": ["https://pubmed.ncbi.nlm.nih.gov/30183512/"],
+  "tiktok": "„Hab dich lieb“ zum neuen Kollegen gesagt und innerlich gekündigt? 💀 Nach Gesprächen unterschätzen wir im Schnitt, wie sehr uns das Gegenüber mochte. Was war dein peinlichster Satz? 👇 #psychologie #overthinking #peinlich #smalltalk #wissen",
+  "yt_title": "„Hab dich lieb“ … zum neuen Kollegen 💀 #psychologie #shorts",
+  "yt_desc": "Nachts um drei spielt dein Kopf jedes peinliche Gespräch nochmal ab. Dabei ist sein Urteil im Schnitt zu streng: Nach Gesprächen unterschätzen Menschen systematisch, wie sehr ihr Gegenüber sie mochte (Liking Gap). Das zeigte sich bei Fremden im Labor und über mehrere Monate bei Mitbewohnern im Wohnheim.\n\nDie Szene mit dem Kollegen ist erfunden, die Balken sind schematisch.\n\nQuelle: Boothby et al. (2018), Psychological Science, https://pubmed.ncbi.nlm.nih.gov/30183512/\n\n#psychologie #likinggap #overthinking #shorts",
+  "yt_tags": "psychologie, liking gap, overthinking, peinlich, sympathie, smalltalk, selbstbewusstsein, shorts",
+  "cover": "HAB DICH LIEB?!",
+  "szenen": [
+    {"typ": "wort", "sagt": "Hab dich lieb, sagst du. Zum neuen Kollegen.", "betont": ["lieb", "Kollegen"], "emoji": "💀"},
+    {"typ": "gedanke", "sagt": "Nachts um drei läuft die Wiederholung. In Zeitlupe.", "emoji": "😳", "gedanken": ["Warum LIEB?!", "Ich kündige.", "Neue Stadt, neuer Name"]},
+    {"typ": "stempel", "sagt": "Dein Urteil steht: Der findet mich komplett seltsam.", "zeile": "Der findet mich komplett seltsam.", "stempel": "UNGEPRÜFT"},
+    {"typ": "wort", "sagt": "Nur hat dein Kopf da was übersehen.", "betont": ["übersehen"], "emoji": "👀"},
+    {"typ": "wort", "sagt": "Im Labor quatschen Fremde. Danach schätzen sie: Mag der mich?", "betont": ["Fremde", "Mag"]},
+    {"typ": "balken", "sagt": "Und sie schätzen systematisch daneben. Zu niedrig.", "balken": [["Du denkst", 40, "😬"], ["Wirklich gemocht", 75, "😊"]]},
+    {"typ": "wort", "sagt": "Okay, Fremde halt. Aber Mitbewohner im Wohnheim? Dasselbe. Monatelang.", "betont": ["Dasselbe", "Monatelang"], "emoji": "🚪"},
+    {"typ": "stempel", "sagt": "Dein Urteil von nachts um drei? Vermutlich zu streng.", "zeile": "Der findet mich komplett seltsam.", "stempel": "ZU STRENG"},
+    {"typ": "chat", "sagt": "Und der Kollege? Der schreibt am nächsten Morgen.", "name": "Neuer Kollege", "nachrichten": [["du", "Morgen! Kaffee?"], ["ich", "Klar. Und wegen gestern …"], ["du", "Hab dich auch lieb 😂"]]},
+    {"typ": "cta", "sagt": "Schick das jemandem, der nachts um drei Gespräche nachspielt.", "zeile": "Schick das deinem Nachtgrübler", "emoji": "🌙"}
+  ]
+}

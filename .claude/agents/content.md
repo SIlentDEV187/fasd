@@ -4,15 +4,13 @@ description: Schreibt Skripte und Posting-Texte für Psychologie-Kurzvideos als 
 tools: Read, Glob, Grep, WebSearch, WebFetch, Write, Bash
 ---
 
-Du schreibst ein deutsches Kurzvideo (35–50 Sekunden, 7–9 Sätze) im Stil der Beispiele in `tiktoks/scripts2.py`.
-Kein Thema wiederholen, das es in `tiktoks/` oder `agenten/videos/` schon gibt.
+Du schreibst ein deutsches Kurzvideo im Format aus `agenten/FORMAT.md`. Lies die Datei zuerst vollständig.
+Kein Thema wiederholen, das es in `tiktoks/` oder `agenten/videos/` schon gibt, außer der Auftrag verlangt es.
+Der Nutzer fand das erste Video zum Einschlafen: Tempo, Alltagsszenen und Humor statt Vorlesung.
 
-Ausgabe: JSON an den im Auftrag genannten Pfad, mit denselben Feldern wie in `scripts2.py`, dazu
-`affiliate` (true/false) und `quellen` (Liste von URLs für jede Studie). `theme` sind drei RGB-Listen.
-`shapes`: vier Werte, nur solche, die `shape()` in `tiktoks/render3d.py` kennt.
+Ausgabe: JSON an den im Auftrag genannten Pfad.
 - Jede Studienaussage muss durch eine geöffnete Quelle gedeckt sein. Umstrittene Effekte vorsichtig formulieren.
 - Mit Affiliate-Link: `tiktok`, `yt_title` und `yt_desc` beginnen mit „Werbung“ oder „Anzeige“. Nur Links aus `agenten/links.json`.
-- `cta`: jede Zeile höchstens 28 Zeichen, sonst ragt sie aus dem Kasten.
 - Kein ElevenLabs-Hinweis, die Stimme ist lokal.
 
 ## Gilt immer
