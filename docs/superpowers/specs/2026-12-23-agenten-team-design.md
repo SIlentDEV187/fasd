@@ -4,15 +4,18 @@
 
 ## Zweck
 Ein Chef-Agent läuft nach Zeitplan rund um die Uhr, verteilt Arbeit an Unter-Agenten und
-soll Einnahmen über Affiliate-Inhalte (Psychologie-Videos) und Anfragen an die
-Gebäudereinigung (Bremen) bringen.
+soll Einnahmen über Affiliate-Inhalte (Psychologie-Videos) bringen.
+
+**Änderung vom 2026-12-23 (Nutzer):** Gmail und die Gebäudereinigung gehören nicht dazu.
+Kein Agent greift auf ein Postfach zu.
 
 ## Rollen
-Scout (Partnerprogramme), Content (Skripte, Videos, Posting-Texte), Sales (Gmail-Anfragen,
-Antwortentwürfe), Prüfer (Kennzeichnung, Fakten, Rechte), Auswertung (Zahlen, Bericht).
+Scout (Partnerprogramme), Content (Skripte, Videos, Posting-Texte), Sales (Link-Seite,
+Verkaufstexte, Antwortvorlagen für Kommentare), Prüfer (Kennzeichnung, Fakten, Rechte), Auswertung (Zahlen, Bericht).
 
 ## Takt
-Stündlich: Anfragen. Täglich: Inhalte, Bewertung, Morgenbericht mit Freigabeliste.
+Alle sechs Stunden ein Arbeitsschritt: Scout, Content, Sales, Auswertung mit Morgenbericht und
+Freigabeliste. Stündlich entfällt, weil es ohne Postfach keine Anfragen zu prüfen gibt.
 
 ## Auslese (Wunsch des Nutzers)
 - Schwacher Agent: Ein Herausforderer mit anderer Arbeitsweise läuft parallel auf denselben Aufgaben.
@@ -23,7 +26,7 @@ Stündlich: Anfragen. Täglich: Inhalte, Bewertung, Morgenbericht mit Freigabeli
   Entfernte Agenten werden archiviert, nicht gelöscht.
 
 ## Grenzen
-- Ohne Ja des Nutzers wird nichts gepostet, verschickt oder bezahlt. Gmail: nur Entwürfe.
+- Ohne Ja des Nutzers wird nichts gepostet, verschickt oder bezahlt. Kein Zugriff auf Gmail, Kalender oder Drive.
 - Keine Kaltakquise. Affiliate-Inhalte sind als Werbung gekennzeichnet.
 - Keine ElevenLabs-Free-Stimme in kommerziellen Inhalten.
 - Keine erfundenen Zahlen, Bewertungen oder Links. Keine Kundendaten im Repo.

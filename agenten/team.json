@@ -1,0 +1,39 @@
+{
+  "agenten": [
+    {
+      "id": "scout-1",
+      "rolle": "scout",
+      "status": "aktiv",
+      "seit": "2026-12-23",
+      "stil": "Zuerst Passung zum Video-Thema, dann Provision. Lieber ein Programm gründlich als fünf oberflächlich."
+    },
+    {
+      "id": "content-1",
+      "rolle": "content",
+      "status": "aktiv",
+      "seit": "2026-12-23",
+      "stil": "Überraschende Behauptung in den ersten zwei Sekunden, eine belegte Studie, ein Alltagstipp, dann die Empfehlung."
+    },
+    {
+      "id": "sales-1",
+      "rolle": "sales",
+      "status": "aktiv",
+      "seit": "2026-12-23",
+      "stil": "Ehrlich und konkret: ein Nutzen, ein Einwand, eine klare Handlungsaufforderung. Kein künstlicher Zeitdruck."
+    },
+    {
+      "id": "pruefer-1",
+      "rolle": "pruefer",
+      "status": "aktiv",
+      "seit": "2026-12-23",
+      "stil": "Streng. Im Zweifel durchfallen lassen und den Grund nennen."
+    },
+    {
+      "id": "auswertung-1",
+      "rolle": "auswertung",
+      "status": "aktiv",
+      "seit": "2026-12-23",
+      "stil": "Drei Sätze Lage, eine Empfehlung. Keine Zahl ohne Quelle."
+    }
+  ]
+}
