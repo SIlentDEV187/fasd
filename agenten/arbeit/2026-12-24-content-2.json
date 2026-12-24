@@ -1,0 +1,24 @@
+{
+  "slug": "11_geschenkpreis",
+  "nr": 11,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": ["https://www.gsb.stanford.edu/faculty-research/publications/money-cant-buy-love-asymmetric-beliefs-about-link-between-gift-price"],
+  "tiktok": "Preisschild „aus Versehen“ drangelassen? 🏷️ Wer schenkt, erwartet: teurer kommt besser an. Beschenkte berichteten in drei Studien keinen Zusammenhang zwischen Preis und Wertschätzung. Was war dein bestes Geschenk unter 10 Euro? 👇 #psychologie #geschenke #weihnachten #peinlich #wissen",
+  "yt_title": "Preisschild am Geschenk vergessen … „aus Versehen“ 🏷️ #psychologie #shorts",
+  "yt_desc": "Du hast extra viel ausgegeben und wartest auf den großen Moment. In drei Studien erwarteten Schenkende: Je teurer das Geschenk, desto mehr wird es geschätzt. Beschenkte berichteten dagegen keinen Zusammenhang zwischen dem Preis und ihrer Wertschätzung. Das heißt nicht, dass der Preis nie und bei niemandem eine Rolle spielt.\n\nDer Tipp, einfach nach dem Wunsch zu fragen, ist unser eigener und kein Ergebnis dieser Studien.\n\nDie Szene mit der Schwester ist erfunden, die Balken sind schematisch.\n\nQuelle (Abstract): Flynn & Adams (2009), Journal of Experimental Social Psychology, https://www.gsb.stanford.edu/faculty-research/publications/money-cant-buy-love-asymmetric-beliefs-about-link-between-gift-price\n\n#psychologie #geschenke #weihnachten #shorts",
+  "yt_tags": "psychologie, geschenke, geschenkpreis, weihnachten, wertschätzung, schenken, preisschild, shorts",
+  "cover": "PREISSCHILD NOCH DRAN",
+  "szenen": [
+    {"typ": "wort", "sagt": "Am Geschenk klebt das Preisschild. Aus Versehen. Klar.", "betont": ["Preisschild", "Klar"], "emoji": "🏷️"},
+    {"typ": "gedanke", "sagt": "Du wartest, dass deine Schwester hinguckt.", "emoji": "😏", "gedanken": ["Dreh es um.", "Andere Seite!", "Das war TEUER."]},
+    {"typ": "stempel", "sagt": "Dein Plan: Teurer kommt besser an.", "zeile": "Teurer kommt besser an.", "stempel": "MOMENT"},
+    {"typ": "wort", "sagt": "Drei Studien haben genau da nachgehakt.", "betont": ["Drei", "nachgehakt"], "emoji": "🔍"},
+    {"typ": "wort", "sagt": "Wer schenkt, erwartet: Je teurer, desto mehr wird's geschätzt.", "betont": ["teurer", "mehr"], "emoji": "🎁"},
+    {"typ": "balken", "sagt": "Und die Beschenkten? Bei denen: kein Zusammenhang mit dem Preis.", "balken": [["Günstig", 70, "😊"], ["Teuer", 70, "😊"]]},
+    {"typ": "wort", "sagt": "Dein Konto weint leise.", "betont": ["Konto", "leise"], "emoji": "💸"},
+    {"typ": "wort", "sagt": "Mein Tipp, keine Studie: Frag nächstes Mal, was sie wirklich will.", "betont": ["Tipp", "Frag"], "emoji": "💡"},
+    {"typ": "chat", "sagt": "Ach ja, das Preisschild. Hat sie gesehen.", "name": "Schwester", "nachrichten": [["du", "Da klebt noch der Preis dran."], ["ich", "Oh nein, wie peinlich 🙈"], ["du", "Minus 70 Prozent. Respekt."]]},
+    {"typ": "cta", "sagt": "Was war dein bestes Geschenk unter zehn Euro?", "zeile": "Dein bestes Geschenk unter 10 Euro?", "emoji": "👇"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "11_geschenkpreis",
+  "nr": 11,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": [
+    "https://www.gsb.stanford.edu/faculty-research/publications/money-cant-buy-love-asymmetric-beliefs-about-link-between-gift-price",
+    "https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts"
+  ],
+  "tiktok": "Espressomaschine verschenkt, gefeiert wird der Karton. 📦 Schenkende erwarten für teurere Geschenke mehr Wertschätzung. Bei den Beschenkten zeigte sich dieser Zusammenhang in drei Studien nicht. Was war dein bestes Geschenk unter zehn Euro? 👇 #psychologie #geschenke #weihnachten #schenken #wissen",
+  "yt_title": "Teures Geschenk = Extrapunkte? 🎁 #psychologie #shorts",
+  "yt_desc": "Du hast richtig Geld ausgegeben und wartest auf die große Dankbarkeit. Drei Studien fanden dazu zwei Sichtweisen: Schenkende erwarteten, dass ein teureres Geschenk mehr geschätzt wird, weil es aus ihrer Sicht mehr Aufmerksamkeit ausdrückt. Beschenkte berichteten keinen solchen Zusammenhang zwischen Preis und Wertschätzung. In einer der Studien ging es um Verlobungsringe.\n\nDas heißt nicht, dass der Preis bei jedem Menschen und jedem Geschenk egal ist.\n\nTipp (von uns, kein Ergebnis der Studie): Erzähl, warum du genau dieses Geschenk ausgesucht hast.\n\nDie Szene mit Tante Renate ist erfunden, die Balken sind schematisch.\n\nQuelle: Flynn & Adams (2009), Journal of Experimental Social Psychology, 45(2), 404–409, Zusammenfassung: https://www.gsb.stanford.edu/faculty-research/publications/money-cant-buy-love-asymmetric-beliefs-about-link-between-gift-price\nZu den Verlobungsringen: https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts\n\n#psychologie #geschenke #weihnachten #shorts",
+  "yt_tags": "psychologie, geschenke, schenken, weihnachten, geschenkpreis, wertschätzung, dankbarkeit, shorts",
+  "cover": "NULL EXTRAPUNKTE?",
+  "szenen": [
+    {"typ": "wort", "sagt": "Teures Geschenk? Bringt dir womöglich null Extrapunkte.", "betont": ["Teures", "null"], "emoji": "🎁"},
+    {"typ": "chat", "sagt": "Du schenkst Tante Renate eine Espressomaschine.", "name": "Tante Renate", "nachrichten": [["ich", "Und? Wie ist die Maschine?"], ["du", "Der KARTON ist super!"], ["du", "Da wohnt jetzt die Katze."]]},
+    {"typ": "gedanke", "sagt": "In deinem Kopf läuft längst die Rechnung.", "emoji": "😤", "gedanken": ["Das war dreistellig!", "Wo bleiben die Tränen?", "Kassenbon einrahmen?"]},
+    {"typ": "stempel", "sagt": "Teurer heißt doch: mehr Dankbarkeit. Oder?", "zeile": "Teurer = mehr Dankbarkeit", "stempel": "MOMENT"},
+    {"typ": "wort", "sagt": "Drei Studien. Schenkende erwarten: Je teurer, desto mehr Wertschätzung.", "betont": ["teurer", "Wertschätzung"], "emoji": "💸"},
+    {"typ": "balken", "sagt": "Und die Beschenkten? Bei denen zeigte sich kein solcher Zusammenhang.", "balken": [["Günstig", 70, "🧦"], ["Teuer", 70, "💎"]]},
+    {"typ": "wort", "sagt": "Auch nicht bei Verlobungsringen.", "betont": ["Verlobungsringen"], "emoji": "💍"},
+    {"typ": "wort", "sagt": "Unser Tipp, nicht aus der Studie: Erzähl, warum du's ausgesucht hast.", "betont": ["Tipp", "warum"], "emoji": "💬"},
+    {"typ": "chat", "sagt": "Dann klappt's vielleicht auch mit Renate.", "name": "Tante Renate", "nachrichten": [["ich", "Damit du an unsere Kaffeerunden denkst."], ["du", "Ach, wie schön! Sonntag um drei?"], ["du", "Bring einen Karton mit."]]},
+    {"typ": "cta", "sagt": "Was war dein bestes Geschenk unter zehn Euro?", "zeile": "Bestes Geschenk unter 10 Euro?", "emoji": "👇"}
+  ]
+}
