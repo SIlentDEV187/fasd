@@ -17,3 +17,7 @@ Jede Szene hat `sagt` (gesprochener Text, 3–14 Wörter, Zahlen ausgeschrieben)
 Kein Kalender-Emoji (📅 zeigt immer den 17. Juli).
 Regeln: Szene 1 ist der Aufmacher und dauert unter drei Sekunden. Nie zwei gleiche Typen hintereinander außer `wort`.
 Die Balken zeigen keine Zahlen und tragen den Hinweis „schematisch“. Letzte Szene ist `cta`.
+
+**Nicht nach Schablone:** YouTube kann Serien, die nach Vorlage aussehen, von der Vergütung ausschließen. Reihenfolge und Auswahl
+der Szenentypen deshalb deutlich anders als in den letzten beiden Videos unter `agenten/videos/`. Nicht jedes Video braucht Balken,
+Stempel oder einen Chat als Pointe. Jedes Video hat einen eigenen Gedanken, der über die Studie hinausgeht und als eigener gekennzeichnet ist.
