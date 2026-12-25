@@ -1,0 +1,24 @@
+{
+  "slug": "12_neustart_effekt",
+  "nr": 12,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": ["https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf"],
+  "tiktok": "„Ab Montag neues Leben!“ Welcher Montag? 🍕 Zum Wochen-, Monats- und Jahresstart gingen Studierende eher ins Uni-Fitnessstudio (Neustart-Effekt). Was startest du am Montag? 👇 #psychologie #vorsätze #montag #motivation #wissen",
+  "yt_title": "Vorsätze brauchen kein Silvester. Montag geht auch 🍕 #psychologie #shorts",
+  "yt_desc": "Ab morgen neues Leben, heute noch Pizza. Das Muster dahinter heißt Neustart-Effekt: Nach zeitlichen Einschnitten wie dem Beginn einer Woche, eines Monats oder eines Jahres gehen Menschen ihre Ziele eher an.\n\nAusgewertet wurden unter anderem die Besuche von 11.912 Studierenden in einem Uni-Fitnessstudio in den USA. Die Wahrscheinlichkeit für einen Besuch lag zum Wochenbeginn 33,4 Prozent über dem Ausgangswert, zum Jahresbeginn 11,6 Prozent. Auf einer Website für Zielverträge war der Jahresbeginn dagegen stärker als der Wochenbeginn. Es sind Beobachtungsdaten. Dass man deshalb länger durchhält, zeigen sie nicht: Die Motivation ließ im Lauf der Woche, des Monats und des Jahres wieder nach.\n\nDer Tipp mit dem winzigen Schritt am Montag ist unser eigener und kein Ergebnis dieser Studie.\n\nDer Chat ist erfunden, die Balken sind schematisch.\n\nQuelle: Dai, Milkman & Riis (2014), Management Science, https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf\n\n#psychologie #neustarteffekt #vorsätze #shorts",
+  "yt_tags": "psychologie, neustart-effekt, fresh start effect, vorsätze, neujahr, montag, motivation, shorts",
+  "cover": "MONTAG STATT SILVESTER",
+  "szenen": [
+    {"typ": "wort", "sagt": "Vorsätze brauchen kein Silvester. Montag geht auch.", "betont": ["Silvester", "Montag"], "emoji": "🎆"},
+    {"typ": "gedanke", "sagt": "Du kennst das: Ab morgen neues Leben. Heute noch Pizza.", "emoji": "🍕", "gedanken": ["Ab morgen Salat.", "Heute zählt nicht.", "Tomate ist Gemüse."]},
+    {"typ": "wort", "sagt": "Forschende schauten nach: Wann gehen Studierende ins Uni-Fitnessstudio?", "betont": ["Wann", "Uni-Fitnessstudio"], "emoji": "🏋️"},
+    {"typ": "balken", "sagt": "Zum Wochenstart eher. Danach lässt es nach.", "balken": [["Wochenstart", 80, "💪"], ["Ende der Woche", 50, "🛋️"]]},
+    {"typ": "wort", "sagt": "Auch zum Monatsstart und Jahresanfang. Das heißt Neustart-Effekt.", "betont": ["Jahresanfang", "Neustart-Effekt"], "emoji": "🔄"},
+    {"typ": "stempel", "sagt": "Heißt das, du hältst durch? Das zeigt die Studie nicht.", "zeile": "Montag gestartet, für immer fit.", "stempel": "UNBELEGT"},
+    {"typ": "wort", "sagt": "Tipp von mir, nicht aus der Studie: Mach's montags winzig.", "betont": ["Tipp", "winzig"], "emoji": "🤏"},
+    {"typ": "wort", "sagt": "Schuhe an. Einmal um den Block. Fertig.", "betont": ["Schuhe", "Fertig"], "emoji": "👟"},
+    {"typ": "chat", "sagt": "Und wenn's schiefgeht? Der nächste Montag kommt bestimmt.", "name": "Beste Freundin", "nachrichten": [["ich", "Ab Montag neues Leben!"], ["du", "Welcher Montag?"], ["ich", "Ja."]]},
+    {"typ": "cta", "sagt": "Was startest du am Montag? Schreib's drunter.", "zeile": "Was startest du am Montag?", "emoji": "👇"}
+  ]
+}
