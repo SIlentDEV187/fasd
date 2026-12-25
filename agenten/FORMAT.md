@@ -14,5 +14,6 @@ Jede Szene hat `sagt` (gesprochener Text, 3–14 Wörter, Zahlen ausgeschrieben)
 | `stempel` | Behauptung, dann Stempel drauf | `zeile` (≤ 40 Zeichen), `stempel` (≤ 9 Zeichen, z. B. FALSCH) |
 | `cta` | Schluss | `zeile` (≤ 40 Zeichen), `emoji` |
 
+Kein Kalender-Emoji (📅 zeigt immer den 17. Juli).
 Regeln: Szene 1 ist der Aufmacher und dauert unter drei Sekunden. Nie zwei gleiche Typen hintereinander außer `wort`.
 Die Balken zeigen keine Zahlen und tragen den Hinweis „schematisch“. Letzte Szene ist `cta`.
