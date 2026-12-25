@@ -1,0 +1,117 @@
+{
+  "slug": "12_neustart_effekt",
+  "nr": 12,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": [
+    "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf"
+  ],
+  "tiktok": "„Erstes Mal hier?“ Du zahlst da seit einem Jahr. 🏋️ Zum Start von Woche, Monat oder Jahr gehen Menschen ihre Ziele eher an, zeigen Daten aus drei Feldstudien. Was fängst du seit Ewigkeiten „ab Montag“ an? 👇 #psychologie #neustart #vorsätze #gym #wissen",
+  "yt_title": "„Erstes Mal hier?“ … Mitglied seit einem Jahr 🏋️ #psychologie #shorts",
+  "yt_desc": "Du stehst im Gym, und der Empfang hält dich für neu. Dabei zahlst du seit einem Jahr. Warum du trotzdem glaubst, dass es diesmal klappt? Vielleicht steckt der Neustart-Effekt dahinter.\n\nIn drei Feldstudien stiegen nach zeitlichen Einschnitten, etwa zum Beginn einer Woche, eines Monats oder eines Jahres, die Google-Suchen nach „diet“, die Gym-Besuche an einer Universität und die Selbstverpflichtungen auf einer Ziele-Website. Ob jemand sein Ziel am Ende erreicht, ist damit nicht gesagt. Warum der Effekt entsteht, wurde nicht direkt getestet.\n\nDer Tipp mit den Schuhen ist unser eigener und kein Ergebnis der Studie.\n\nDie Szene im Gym ist erfunden, die Balken sind schematisch.\n\nQuelle: Dai, Milkman & Riis (2014), Management Science, https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf\n\n#psychologie #neustarteffekt #vorsätze #shorts",
+  "yt_tags": "psychologie, neustart-effekt, fresh start effect, vorsätze, motivation, montag, fitnessstudio, shorts",
+  "cover": "ERSTES MAL HIER?",
+  "szenen": [
+    {
+      "typ": "wort",
+      "sagt": "Erstes Mal hier? Fragt der Typ im Gym.",
+      "betont": [
+        "Erstes",
+        "Gym"
+      ],
+      "emoji": "🏋️"
+    },
+    {
+      "typ": "gedanke",
+      "sagt": "Du bist Mitglied. Seit einem Jahr.",
+      "emoji": "😳",
+      "gedanken": [
+        "Nicht rot werden.",
+        "Zwölfmal bezahlt.",
+        "Wo ist die Umkleide?"
+      ]
+    },
+    {
+      "typ": "stempel",
+      "sagt": "Aber diesmal ziehst du's durch. Diesmal wirklich.",
+      "zeile": "Diesmal zieh ich's durch.",
+      "stempel": "SOSO"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Lach nicht, den Schub sieht man in Daten: Neustart-Effekt.",
+      "betont": [
+        "Schub",
+        "Neustart-Effekt"
+      ],
+      "emoji": "🚀"
+    },
+    {
+      "typ": "balken",
+      "sagt": "An einer Uni gingen Studierende zum Wochenstart eher ins Gym.",
+      "balken": [
+        [
+          "Wochenstart",
+          85,
+          "🏋️"
+        ],
+        [
+          "Wochenende",
+          60,
+          "🛋️"
+        ]
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Monatsanfang, Jahresanfang: auch da. Ob man durchhält? Offen.",
+      "betont": [
+        "Jahresanfang",
+        "Offen"
+      ],
+      "emoji": "📅"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Januar verpasst? Egal. Der nächste Montag kommt.",
+      "betont": [
+        "Egal",
+        "Montag"
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Tipp von mir, nicht aus der Studie: Sonntagabend Sportschuhe an die Tür.",
+      "betont": [
+        "Tipp",
+        "Sportschuhe"
+      ],
+      "emoji": "👟"
+    },
+    {
+      "typ": "chat",
+      "sagt": "Und am Empfang? Hast du einfach Ja gesagt.",
+      "name": "Kumpel",
+      "nachrichten": [
+        [
+          "du",
+          "Wie war's im Gym?"
+        ],
+        [
+          "ich",
+          "Gut. Hab jetzt ein Probetraining."
+        ],
+        [
+          "du",
+          "Du bist da MITGLIED."
+        ]
+      ]
+    },
+    {
+      "typ": "cta",
+      "sagt": "Was fängst du seit Ewigkeiten ab Montag an?",
+      "zeile": "Was startest du immer „ab Montag“?",
+      "emoji": "👇"
+    }
+  ]
+}
