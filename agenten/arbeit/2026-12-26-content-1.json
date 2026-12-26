@@ -1,0 +1,82 @@
+{
+  "slug": "13_ikea_effekt",
+  "nr": 13,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": [
+    "https://dash.harvard.edu/server/api/core/bitstreams/7312037d-2473-6bd4-e053-0100007fdf3b/content"
+  ],
+  "tiktok": "„Das Regal ist schief.“ „Das ist handgemacht.“ 🐸 In einer Studie boten Anfänger für ihr eigenes Origami im Schnitt 23 Cent, andere dafür nur 5. Welches krumme Ding gibst du niemals her? 👇 #psychologie #ikeaeffekt #selbstgemacht #diy #wissen",
+  "yt_title": "5 Cent für diesen Frosch? Frechheit. 🐸 #psychologie #shorts",
+  "yt_desc": "Das Regal ist schief, aber du hast es gebaut. Also ist es natürlich Kunst.\n\nIn einem Experiment falteten Anfänger Frösche oder Kraniche aus Papier. Für ihr eigenes Werk boten sie im Schnitt 23 US-Cent, andere Teilnehmende boten dafür nur 5. Für Origami von Geübten boten andere 27 Cent. Die Forscher nennen das den IKEA-Effekt.\n\nDie Einschränkung: Wer sein Werk wieder zerlegte oder nicht fertig wurde, bei dem verflog der Effekt. Das zeigten weitere Experimente mit Lego und Aufbewahrungsboxen. Getestet wurde an US-Universitäten, mit kleinen Gruppen und kleinen Beträgen.\n\nDer Tipp, andere den Verkaufspreis schätzen zu lassen, ist unser eigener Gedanke und kein Ergebnis der Studie.\n\nDie Szenen mit dem Regal sind erfunden, die Balken sind schematisch.\n\nQuelle (Autorenmanuskript): Norton, Mochon & Ariely (2012), Journal of Consumer Psychology, https://dash.harvard.edu/server/api/core/bitstreams/7312037d-2473-6bd4-e053-0100007fdf3b/content\n\n#psychologie #ikeaeffekt #selbstgemacht #shorts",
+  "yt_tags": "psychologie, ikea-effekt, ikea effect, selbstgemacht, diy, origami, verkaufen, shorts",
+  "cover": "SCHIEF, ABER MEINS",
+  "szenen": [
+    {
+      "typ": "chat",
+      "sagt": "Schief, aber selbst gebaut? Für dich Gold wert.",
+      "name": "Mitbewohner",
+      "nachrichten": [
+        ["du", "Dein Regal ist schief."],
+        ["ich", "Das ist handgemacht."],
+        ["du", "Da rollt der Apfel runter."]
+      ]
+    },
+    {
+      "typ": "gedanke",
+      "sagt": "In einer Studie falteten Anfänger Papierfrösche und Kraniche.",
+      "emoji": "🐸",
+      "gedanken": ["Ist das ein Bein?", "Oder ein Schnabel?", "Egal. Perfekt."]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Andere boten dafür im Schnitt fünf Cent.",
+      "betont": ["fünf", "Cent"],
+      "emoji": "🪙"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Die Bastler selbst? Dreiundzwanzig! Für Knitterpapier.",
+      "betont": ["Dreiundzwanzig", "Knitterpapier"],
+      "emoji": "🤩"
+    },
+    {
+      "typ": "balken",
+      "sagt": "Fast so viel, wie andere für Origami von Könnern boten.",
+      "balken": [
+        ["Eigenes Werk", 77, "🐸"],
+        ["Vom Könner", 90, "🏆"]
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Das ist der Ikea-Effekt. Aber nur, wenn du fertig wirst.",
+      "betont": ["Ikea-Effekt", "fertig"],
+      "emoji": "🔧"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Halb gebaut? Effekt verpufft.",
+      "betont": ["Halb", "verpufft"],
+      "emoji": "💨"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Mein Gedanke, nicht aus der Studie: Beim Verkaufen andere den Preis schätzen lassen.",
+      "betont": ["Gedanke", "andere"],
+      "emoji": "💡"
+    },
+    {
+      "typ": "gedanke",
+      "sagt": "Fünf Euro fürs Regal? Gut. Dann bleibt's eben hier.",
+      "emoji": "😤",
+      "gedanken": ["Banause.", "Das ist KUNST.", "Wo ist der Apfel?"]
+    },
+    {
+      "typ": "cta",
+      "sagt": "Welches krumme Ding gibst du niemals her?",
+      "zeile": "Welches krumme Ding gibst du nie her?",
+      "emoji": "👇"
+    }
+  ]
+}
