@@ -21,3 +21,4 @@ Die Balken zeigen keine Zahlen und tragen den Hinweis „schematisch“. Letzte 
 **Nicht nach Schablone:** YouTube kann Serien, die nach Vorlage aussehen, von der Vergütung ausschließen. Reihenfolge und Auswahl
 der Szenentypen deshalb deutlich anders als in den letzten beiden Videos unter `agenten/videos/`. Nicht jedes Video braucht Balken,
 Stempel oder einen Chat als Pointe. Jedes Video hat einen eigenen Gedanken, der über die Studie hinausgeht und als eigener gekennzeichnet ist.
+Auch der Schluss wechselt: nicht jedes Mal eigener Tipp, Rückgriff auf den Aufmacher, dann `cta`.

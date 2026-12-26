@@ -1,0 +1,110 @@
+{
+  "slug": "13_ikea_effekt",
+  "nr": 13,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": [
+    "https://dash.harvard.edu/bitstreams/7312037d-2473-6bd4-e053-0100007fdf3b/download"
+  ],
+  "tiktok": "Schief? Das ist Charakter. 🔩 Wer etwas selbst baut, findet es oft wertvoller als andere. In einem Experiment boten Laien für ihr eigenes Origami fast fünfmal so viel wie Fremde. Was hast du gebaut, das nur du schön findest? 👇 #psychologie #ikeaeffekt #selbstgebaut #diy #wissen",
+  "yt_title": "Dein Regal ist schief. Du liebst es trotzdem. 🔩 #psychologie #shorts",
+  "yt_desc": "Das Regal steht schief, eine Schraube ist übrig, und du bist trotzdem stolz wie Bolle. Dahinter könnte der IKEA-Effekt stecken: Selbst Gebautes ist uns mehr wert.\n\nIn einem Experiment falteten Laien Origami-Frösche und -Kraniche. Sie boten dafür im Schnitt 23 US-Cent, Unbeteiligte nur 5. Für Origami von Geübten boten andere 27 Cent.\n\nDie Einschränkung: Wer eine Aufbewahrungsbox nicht fertig bauen durfte, bot deutlich weniger als Leute, die sie fertig gebaut hatten. Auch wer ein Lego-Set baute und wieder zerlegte, zeigte den Effekt nicht. Pro Experiment nahmen nur 39 bis 118 Personen teil, getestet wurde an US-Universitäten.\n\nDer Tipp, Fremde den Preis schätzen zu lassen, ist unser eigener und kein Ergebnis der Studie. Die Szene mit dem Regal ist erfunden.\n\nDer Effekt heißt in der Forschung so. Das Video ist keine Werbung für das Möbelhaus.\n\nQuelle: Norton, Mochon & Ariely (2012), Journal of Consumer Psychology, https://dash.harvard.edu/bitstreams/7312037d-2473-6bd4-e053-0100007fdf3b/download\n\n#psychologie #ikeaeffekt #selbstgebaut #shorts",
+  "yt_tags": "psychologie, ikea-effekt, ikea effect, selbst gebaut, diy, origami, verhaltensökonomie, shorts",
+  "cover": "SCHIEF, ABER MEINS",
+  "szenen": [
+    {
+      "typ": "gedanke",
+      "sagt": "Dein Regal ist schief. Du bist verliebt.",
+      "emoji": "🥰",
+      "gedanken": [
+        "Schief? Charakter.",
+        "Hab ICH gebaut.",
+        "Bloß nicht anlehnen."
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Eine Schraube ist übrig. Merk dir die.",
+      "betont": [
+        "Schraube",
+        "Merk"
+      ],
+      "emoji": "🔩"
+    },
+    {
+      "typ": "chat",
+      "sagt": "Dein Besuch ist weniger verliebt.",
+      "name": "Besuch",
+      "nachrichten": [
+        [
+          "du",
+          "Wann baust du das Regal fertig?"
+        ],
+        [
+          "ich",
+          "Das IST fertig."
+        ],
+        [
+          "du",
+          "Oh."
+        ]
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Das heißt IKEA-Effekt: Selbst gebaut ist oft mehr wert. Für dich.",
+      "betont": [
+        "IKEA-Effekt",
+        "dich"
+      ]
+    },
+    {
+      "typ": "stempel",
+      "sagt": "Im Experiment falteten Laien Origami. Fremde boten dafür im Schnitt fünf Cent.",
+      "zeile": "Mein Origami-Frosch. Ein Meisterwerk.",
+      "stempel": "5 CENT"
+    },
+    {
+      "typ": "gedanke",
+      "sagt": "Die Laien selbst? Dreiundzwanzig!",
+      "emoji": "😍",
+      "gedanken": [
+        "Wie vom Profi!",
+        "Das ist ein Frosch.",
+        "Doch. Ein Frosch."
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Aber: Bei halb fertigen Boxen blieb der Effekt aus.",
+      "betont": [
+        "halb",
+        "aus"
+      ],
+      "emoji": "📦"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Mein Tipp, nicht aus der Studie: Beim Verkaufen Fremde den Preis schätzen lassen.",
+      "betont": [
+        "Tipp",
+        "Fremde"
+      ]
+    },
+    {
+      "typ": "gedanke",
+      "sagt": "Und die Schraube? Die hätte das Regal gerade gehalten.",
+      "emoji": "😬",
+      "gedanken": [
+        "Ach. DIE war das.",
+        "Jetzt ist es Kunst."
+      ]
+    },
+    {
+      "typ": "cta",
+      "sagt": "Was hast du gebaut, das nur du magst?",
+      "zeile": "Was hast du gebaut, das nur du magst?",
+      "emoji": "👇"
+    }
+  ]
+}
