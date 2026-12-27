@@ -1,0 +1,75 @@
+{
+  "slug": "14_wissensillusion",
+  "nr": 14,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901/"
+  ],
+  "tiktok": "„Zipp“ ist keine Erklärung. 🤐 Gib dir ein bis sieben Punkte: Wie gut verstehst du einen Reißverschluss? Dann erklär ihn laut, Schritt für Schritt. In einer Studie stuften sich Studierende nach so einem Versuch niedriger ein. Deine Punkte vorher und nachher? 👇 #psychologie #wissensillusion #selbsttest #reißverschluss #wissen",
+  "yt_title": "Wetten, du kannst keinen Reißverschluss erklären? 🤐 #psychologie #shorts",
+  "yt_desc": "Mach mit: Gib dir ein bis sieben Punkte dafür, wie gut du einen Reißverschluss verstehst. Dann erkläre ihn laut, Schritt für Schritt. Und jetzt noch mal Punkte.\n\nSo ähnlich lief es in einer Studie von 2002. Studierende schätzten auf einer Skala von 1 bis 7 ein, wie gut sie Geräte verstehen, und schrieben dann ausführliche Erklärungen, je nach Gruppe zum Beispiel zu Reißverschluss, Spültoilette oder Zylinderschloss. Danach stuften sie ihr Verständnis im Schnitt niedriger ein. Viele waren überrascht, wie wenig sie wussten. Die Forscher nennen das „illusion of explanatory depth“, hier kurz Wissensillusion.\n\nDie Einschränkung: Die Gruppen waren klein (in den ersten vier Teilstudien je 16 bis 33 Personen), und es waren Studierende in den USA. Bei Abläufen, also dem Wissen, wie man etwas macht, sank die Einschätzung nicht, bei Fakten deutlich weniger.\n\nDer Trick mit dem Besserwisser ist unser eigener und kein Ergebnis der Studie. Der Chat ist erfunden, die Balken sind schematisch.\n\nQuelle: Rozenblit & Keil (2002), Cognitive Science, https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901/\n\n#psychologie #wissensillusion #selbsttest #shorts",
+  "yt_tags": "psychologie, wissensillusion, illusion of explanatory depth, selbsttest, reißverschluss, selbstüberschätzung, besserwisser, shorts",
+  "cover": "ERKLÄR MAL: ZIPP",
+  "szenen": [
+    {
+      "typ": "stempel",
+      "sagt": "Wetten, du kannst keinen Reißverschluss erklären?",
+      "zeile": "Reißverschluss? Weiß doch jeder.",
+      "stempel": "WETTEN?"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Wie gut verstehst du ihn? Gib dir ein bis sieben Punkte.",
+      "betont": ["sieben", "Punkte"],
+      "emoji": "🤐"
+    },
+    {
+      "typ": "chat",
+      "sagt": "Jetzt laut erklären. Warum hält der zu?",
+      "name": "Dein Kopf",
+      "nachrichten": [
+        ["du", "Warum hält der zu?"],
+        ["ich", "Na, da sind Zähnchen. Und dann: zipp."],
+        ["du", "Zipp ist keine Erklärung."]
+      ]
+    },
+    {
+      "typ": "gedanke",
+      "sagt": "Stille? Willkommen im Club.",
+      "emoji": "🫠",
+      "gedanken": ["Das Ding … schiebt.", "Zählt „zipp“ wirklich?", "Ich nehm Knöpfe."]
+    },
+    {
+      "typ": "balken",
+      "sagt": "In Yale sollten Studierende so was erklären. Danach stuften sie ihr Verständnis niedriger ein.",
+      "balken": [
+        ["Vorm Erklären", 80, "😎"],
+        ["Danach", 50, "😶"]
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Viele waren ehrlich überrascht.",
+      "betont": ["überrascht"],
+      "emoji": "😳"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Wissensillusion: Wir glauben, Dinge tiefer zu verstehen, als wir's tun.",
+      "betont": ["Wissensillusion", "tiefer"]
+    },
+    {
+      "typ": "stempel",
+      "sagt": "Mein Trick, nicht aus der Studie: Besserwissern nie widersprechen. Nur fragen: Wie genau?",
+      "zeile": "„Ist doch ganz einfach.“",
+      "stempel": "WIE DENN?"
+    },
+    {
+      "typ": "cta",
+      "sagt": "Und deine Punkte jetzt? Schreib vorher und nachher.",
+      "zeile": "Deine Punkte: vorher und nachher?",
+      "emoji": "👇"
+    }
+  ]
+}
