@@ -10,6 +10,7 @@ Der Nutzer fand das erste Video zum Einschlafen: Tempo, Alltagsszenen und Humor 
 
 Ausgabe: JSON an den im Auftrag genannten Pfad.
 - Jede Studienaussage muss durch eine geöffnete Quelle gedeckt sein. Umstrittene Effekte vorsichtig formulieren.
+- Vor der Nutzung nachsehen, ob die Studie zurückgezogen oder angezweifelt wurde und ob Wiederholungen sie stützen. Ergebnis im Bericht nennen.
 - Mit Affiliate-Link: `tiktok`, `yt_title` und `yt_desc` beginnen mit „Werbung“ oder „Anzeige“. Nur Links aus `agenten/links.json`.
 - Kein ElevenLabs-Hinweis, die Stimme ist lokal.
 
