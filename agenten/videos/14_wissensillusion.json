@@ -1,0 +1,116 @@
+{
+  "slug": "14_wissensillusion",
+  "nr": 14,
+  "stimme": 7,
+  "affiliate": false,
+  "quellen": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901"
+  ],
+  "tiktok": "Hosenstall offen. Das ganze Meeting lang. 🫠 Und jetzt erklär mal, wie so ein Reißverschluss überhaupt funktioniert. In mehreren Experimenten schätzten Studierende ihr Wissen niedriger ein, sobald sie Alltagsgeräte wirklich erklären sollten. Wie geht der Reißverschluss? Ohne Googeln! 👇 #psychologie #wissensillusion #reißverschluss #selbsttest #wissen",
+  "yt_title": "Du weißt nicht, wie dein Reißverschluss funktioniert. Wetten? 🤐 #psychologie #shorts",
+  "yt_desc": "Mach mit: Wie gut verstehst du einen Reißverschluss, von 1 (kaum) bis 7 (richtig tief)? Dann erklär ihn laut, Schritt für Schritt. Und jetzt gib dir noch mal eine Zahl.\n\nSo ähnlich lief es in den Experimenten von Rozenblit und Keil. Studierende bewerteten erst ihr Verständnis und schrieben dann Erklärungen, je nach Gruppe etwa zu Reißverschluss und Klospülung oder zu Helikopter und Nähmaschine. Danach stuften sie ihr Verständnis im Schnitt niedriger ein. Viele waren davon selbst überrascht. Mehrere meinten, mit den anderen Geräten wären sie besser gewesen. Insgesamt schnitten beide Gerätegruppen aber gleich ab.\n\nDie Einschränkung: Bei Abläufen, etwa Kekse backen, sank die Einschätzung nicht. Die ersten drei Experimente hatten nur 16, 33 und 16 Teilnehmende, alle an US-Unis.\n\nDer Verdacht mit den Familienfeiern ist unser eigener und kein Ergebnis der Studie. Die Szene im Meeting ist erfunden, die Balken sind schematisch.\n\nQuelle: Rozenblit & Keil (2002), Cognitive Science, https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901\n\n#psychologie #wissensillusion #selbsttest #shorts",
+  "yt_tags": "psychologie, wissensillusion, illusion of explanatory depth, reißverschluss, selbsttest, selbstüberschätzung, alltag, shorts",
+  "cover": "HOSENSTALL OFFEN",
+  "szenen": [
+    {
+      "typ": "chat",
+      "sagt": "Dein Hosenstall war offen. Das ganze Meeting lang.",
+      "name": "Kollege",
+      "nachrichten": [
+        [
+          "du",
+          "Dein Hosenstall war offen."
+        ],
+        [
+          "ich",
+          "In der Präsentation??"
+        ]
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Wie gut verstehst du Reißverschlüsse? Eins bis sieben.",
+      "betont": [
+        "Reißverschlüsse",
+        "sieben"
+      ],
+      "emoji": "🤐"
+    },
+    {
+      "typ": "wort",
+      "sagt": "Zahl gemerkt? Dann erklär ihn laut. Schritt für Schritt.",
+      "betont": [
+        "Zahl",
+        "laut"
+      ]
+    },
+    {
+      "typ": "gedanke",
+      "sagt": "Äh. Das Dings zieht die Zacken zusammen.",
+      "emoji": "😶",
+      "gedanken": [
+        "Zacken. Dings. Zu.",
+        "Magnete?",
+        "War ich echt eine 6?"
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Studierende mussten das aufschreiben. Auch für die Klospülung.",
+      "betont": [
+        "aufschreiben",
+        "Klospülung"
+      ],
+      "emoji": "🚽"
+    },
+    {
+      "typ": "balken",
+      "sagt": "Danach gaben sie sich im Schnitt weniger Punkte. Vorher war's Wissensillusion.",
+      "balken": [
+        [
+          "Vorm Erklären",
+          80,
+          "😎"
+        ],
+        [
+          "Nachher",
+          55,
+          "🫠"
+        ]
+      ]
+    },
+    {
+      "typ": "gedanke",
+      "sagt": "Mehrere meinten: Mit den anderen Fragen wär ich besser gewesen.",
+      "emoji": "😤",
+      "gedanken": [
+        "Klo liegt mir nicht.",
+        "Helikopter? Easy.",
+        "Nähmaschine? Locker."
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Nö. Beide Gruppen lagen gleichauf.",
+      "betont": [
+        "Nö",
+        "gleichauf"
+      ]
+    },
+    {
+      "typ": "wort",
+      "sagt": "Mein Verdacht, nicht aus der Studie: So entstehen Diskussionen auf Familienfeiern.",
+      "betont": [
+        "Verdacht",
+        "Familienfeiern"
+      ],
+      "emoji": "🍰"
+    },
+    {
+      "typ": "cta",
+      "sagt": "Und wie geht der Reißverschluss jetzt? Ohne Googeln!",
+      "zeile": "Erklär den Reißverschluss. Ohne Googeln.",
+      "emoji": "👇"
+    }
+  ]
+}
