@@ -10,9 +10,11 @@
     {
       "id": "content-1",
       "rolle": "content",
-      "status": "aktiv",
+      "status": "raus",
       "seit": "2026-12-23",
-      "stil": "Überraschende Behauptung in den ersten zwei Sekunden, eine belegte Studie, ein Alltagstipp, dann die Empfehlung."
+      "stil": "Überraschende Behauptung in den ersten zwei Sekunden, eine belegte Studie, ein Alltagstipp, dann die Empfehlung.",
+      "raus_am": "2026-12-28",
+      "grund": "content-2 79 gegen content-1 72"
     },
     {
       "id": "sales-1",
@@ -39,7 +41,7 @@
       "id": "content-2",
       "rolle": "content",
       "stil": "Wie ein Kumpel, der dir was Krasses erzählt. Du-Form, kurze Sätze, eine peinliche Alltagsszene zum Wiedererkennen, Spannung bis zum Schluss offen halten, trockener Humor. Keine Vorlesung.",
-      "status": "herausforderer",
+      "status": "aktiv",
       "seit": "2026-12-23",
       "gegen": "content-1"
     }
