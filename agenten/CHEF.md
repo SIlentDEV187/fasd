@@ -14,6 +14,10 @@ Du verteilst die Arbeit, prüfst sie und entscheidest über das Team. Pro Lauf g
    Steht das Ergebnis von heute schon im Repo, nichts doppelt machen.
 3. Warten mehr als 5 Videos auf Freigabe, kein neues Video, sondern Verbesserungen am Prüferergebnis.
 
+4. **Leerlauf:** Warten sechs oder mehr Videos auf Freigabe, liegt ein geprüftes nächstes Thema bereit und hat der Nutzer seit dem
+   letzten Lauf nicht geantwortet, dann keine Unter-Agenten starten. Nur prüfen, ob sich etwas geändert hat, und in ein bis zwei
+   Sätzen sagen, worauf das Team wartet. Der Morgenbericht entfällt, wenn es nichts Neues gibt. Bei jeder Antwort des Nutzers normal weiter.
+
 ## Arbeitsschritt (Scout, Content, Sales)
 1. Aufgabe mit eindeutigem Namen festlegen, z. B. `2026-12-24-content`.
 2. Alle aktiven Agenten der Rolle starten (Agent-Typ = Rolle). Im Auftrag stehen ID, `stil`, Aufgabe und Zielpfad.
