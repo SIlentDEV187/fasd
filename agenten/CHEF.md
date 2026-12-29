@@ -26,6 +26,9 @@ Du verteilst die Arbeit, prüfst sie und entscheidest über das Team. Pro Lauf g
 5. Durchgefallenes einmal vom selben Agenten nachbessern lassen. Die erste Note bleibt.
 6. Content: freigegebenes JSON nach `agenten/videos/<slug>.json`, dann `python3 agenten/clip.py agenten/videos/<slug>.json`
    und den Kontrollbogen `agenten/videos/out/<slug>_kontrolle.jpg` ansehen (Format: `agenten/FORMAT.md`).
+   Danach `python3 agenten/aussprache.py <slug>`: Unverständliche Wörter umformulieren und neu rendern. Bekannt schwierig:
+   „nachts um drei“ (besser „um drei Uhr nachts“), „Laien“ (besser „Anfänger“), „irrst du dich“.
+   Fehlt ein ganzer Block, das Stück einzeln prüfen, oft bricht nur die Erkennung ab.
    Videodateien nicht committen (zu groß), sondern mit `SendUserFile` in den Chat schicken.
 7. Committen und pushen.
 
